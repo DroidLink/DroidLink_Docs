@@ -1,12 +1,12 @@
 # DroidLink Large Display User Guides
 
-**Document revision 1 — Reviewed November 18, 2026**
+**Document revision 2 — Reviewed November 21, 2026**
 
 These guides explain how to install, operate, and configure the 7-inch
 DroidLink Large Display.
 
-> **Release status:** Large Display V2.1.0 is a hardware-test Beta. Use the
-> Installer entry labeled **Large Display V2.1.0 (Beta)** only when your
+> **Release status:** Large Display V2.2.0 is a hardware-test Beta. Use the
+> Installer entry labeled **Large Display V2.2.0 (Beta)** only when your
 > DroidLink license has been authorized for Large Display testing. This status
 > notice is maintained here so the individual feature guides remain useful
 > when the release status changes.
@@ -49,9 +49,9 @@ New users should begin with [Getting Started](GETTING_STARTED.md).
 ## Recommended setup order
 
 1. Install and pair the Large Display with the Master.
-2. Insert a compatible microSD card if the saved-project features will be used.
+2. Prepare and insert a compatible FAT32 microSD card.
 3. Run **Update Droid** and **Update Audio**.
-4. Save the connected droid as a named profile in Droid Library.
+4. Name the connected Droid and activate Main Bank once in Droid Library.
 5. Add compatible devices that are not already saved on the Master.
 6. Save a device setup backup before editing outputs, groups, inputs, or LEDs.
 7. Test individual devices and actions.

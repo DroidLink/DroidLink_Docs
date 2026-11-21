@@ -1,6 +1,6 @@
 # Device Setup on the DroidLink Large Display
 
-**Document revision 1 — Reviewed November 18, 2026**
+**Document revision 2 — Reviewed November 21, 2026**
 
 ## What Device Setup does
 
@@ -14,6 +14,7 @@ The available sections depend on the device and firmware:
 - Outputs;
 - Groups;
 - Inputs;
+- Holos on compatible DL_AP Maestro/PCA firmware;
 - LEDs; and
 - Sequences.
 
@@ -80,6 +81,26 @@ Groups creates named collections of configured servo outputs. See
 Inputs assigns physical switches and their Short Press, Hold, and Release
 commands. See [INPUT_SETUP.md](INPUT_SETUP.md).
 
+### Holos
+
+On compatible DL_AP devices, **Holos** replaces the unused Inputs tab. It edits
+the saved random-movement behavior used by DS60 and DS61:
+
+- minimum and maximum wait time;
+- minimum and maximum move time;
+- stagger and hold time;
+- continuous-run duration and movement range;
+- return-to-center behavior;
+- whether DS60 performs one twitch or runs continuously; and
+- whether random holo movement starts when the DL_AP powers up.
+
+Tap a value card to enter a number. **Save to Draft** changes only the Display
+draft; tap **Deploy** on the main Device Setup screen to save it to the DL_AP.
+
+When **Return to Center** is selected, each saved random movement returns the
+holo servos to the midpoint of their configured endpoints after the saved hold
+time. Use the DL_AP WebUI if live movement testing is needed during tuning.
+
 ### LEDs
 
 LEDs configures supported strip hardware, named LED sections, startup behavior,
@@ -94,8 +115,8 @@ presets can be opened in the Device LED Preset builder on supported devices.
 ## SD Save: exact setup backup
 
 **SD Save** stores an exact supported setup backup for the selected device. It
-includes the supported output, group, input, LED, calibration/endpoint, and
-startup records currently in the draft.
+includes the supported output, group, input, LED, random-holo,
+calibration/endpoint, and startup records currently in the draft.
 
 The backup does not transfer pairing, the Master MAC, or Wi-Fi credentials.
 Device-local named sequence contents are not included, so this is a setup

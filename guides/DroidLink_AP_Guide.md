@@ -1,8 +1,12 @@
 # DroidLink_AP Complete Guide
 
-**Document revision 2 — Reviewed October 14, 2026**
+**Document revision 3 — Reviewed November 21, 2026**
 
-> DroidLink_AP V2.4.0 supports the Master's on-demand device catalog. RC Actuator Controls require the Maestro or PCA9685 backend; MarcDuino remains command-only. See the [Update Droid and Device Catalog Guide](DroidLink_Update_Droid_and_Device_Catalog_Guide.md) and [RC Actuator Controls Guide](DroidLink_RC_Actuator_Controls_Guide.md).
+> DroidLink_AP V2.4.0 remains the Current release. V2.6.0 Beta adds compatible
+> Large Display setup for random-holo behavior. RC Actuator Controls require
+> the Maestro or PCA9685 backend; MarcDuino remains command-only. See the
+> [Update Droid and Device Catalog Guide](DroidLink_Update_Droid_and_Device_Catalog_Guide.md)
+> and [RC Actuator Controls Guide](DroidLink_RC_Actuator_Controls_Guide.md).
 
 DroidLink_AP combines AstroPixels lighting with a choice of Pololu Maestro,
 PCA9685, or wired Marcduino control. This guide covers hardware, wiring,
@@ -52,6 +56,18 @@ shown in Web Config:
 Custom output names do not change command targeting. Shared sequences operate
 the same mechanism only when the receiving droid uses the same numbered output;
 each droid retains its own calibration.
+
+## Large Display random-holo setup
+
+DroidLink_AP V2.6.0 Beta, Master V2.4.0 Beta, and Large Display V2.2.0 Beta can
+edit the saved DS60/DS61 random-holo settings from **Devices > Setup > Holos**
+on the Large Display. This includes wait and move timing, stagger and hold
+timing, continuous-run duration and range, return-to-center, one-twitch versus
+continuous behavior, and startup behavior.
+
+**Save to Draft** changes only the Large Display draft. Select **Deploy** on
+the main Device Setup screen to save the settings to DroidLink_AP. Use the
+DroidLink_AP WebUI when live movement testing is needed while tuning.
 
 ## Before installation
 

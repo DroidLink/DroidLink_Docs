@@ -57,7 +57,7 @@ firmware.
 
 ## Large Display
 
-Large Display V2.1.0 is a hardware-test Beta for the Waveshare
+Large Display V2.2.0 is a hardware-test Beta for the Waveshare
 ESP32-S3-Touch-LCD-7. The guide library contains first-time setup and a
 separate guide for every tested Large Display feature.
 

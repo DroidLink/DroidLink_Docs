@@ -1,6 +1,6 @@
 # DroidLink Firmware Changelog
 
-**Document revision 10 — Reviewed November 19, 2026**
+**Document revision 11 — Reviewed November 21, 2026**
 
 This is the main user-facing release history for DroidLink firmware.
 
@@ -13,21 +13,31 @@ Some older releases do not have a recorded release date or detailed public notes
 | Device | Version | Status |
 | --- | --- | --- |
 | Master Controller | V2.2.0 | Current |
-| Master Controller | V2.3.0 | Beta |
+| Master Controller | V2.4.0 | Beta |
 | DroidLink Slave | V2.4.0 | Current |
 | DroidLink Slave | V2.5.0 | Beta |
 | Watch Display | V2.2.0 | Current |
 | Watch Display | V2.3.0 | Beta |
-| Large Display | V2.1.0 | Beta |
+| Large Display | V2.2.0 | Beta |
 | MagicPanel | V1.0 | Current |
 | MagicPanel | V1.1.0 | Beta |
 | Periscope | V1.0 | Current |
 | Periscope | V1.1.0 | Beta |
-| RadarEye | V1.0.1 | Current |
+| RadarEye | V1.0.2 | Current |
 | DroidLink_AP | V2.4.0 | Current |
-| DroidLink_AP | V2.5.0 | Beta |
+| DroidLink_AP | V2.6.0 | Beta |
 
 ## Master Controller
+
+### V2.4.0 Beta — November 21, 2026
+
+- Added the Master relay support used to read and deploy compatible DL_AP
+  random-holo settings from the Large Display.
+- Preserved compatibility with earlier device and Display setup records by
+  exchanging the extended holo records only when both ends report support.
+- Designed for Large Display V2.2.0 Beta and DroidLink_AP V2.6.0 Beta.
+- Replaces Master V2.3.0 in the Installer Beta position. Master V2.2.0 remains
+  the Current and Remote OTA release.
 
 ### V2.3.0 Beta — November 18, 2026
 
@@ -146,6 +156,26 @@ Some older releases do not have a recorded release date or detailed public notes
 
 ## Large Display
 
+### V2.2.0 Beta — November 21, 2026
+
+- Added Large Display setup for compatible DL_AP random-holo timing, movement,
+  range, startup, continuous-run, and return-to-center settings.
+- Added a prepared SD card download with the shared output templates and the
+  numbered MP3 audio files used by Update Audio.
+- Added a clear SD Card Required screen and Recheck SD action when no usable
+  card is inserted.
+- Clarified first use: pairing prepares the Master folder and Main Bank, naming
+  adds the Droid to Saved Droids, and activating a bank verifies what is on the
+  Droid.
+- Corrected fresh storage so Main Bank is not shown as live until activation
+  and verification finish.
+- Clarified Editing, On Droid, and Clear Droid Seqs labels throughout Droid
+  Library.
+- Limited MagicPanel Quick Actions to immediate display controls and actual
+  effects instead of setup and persistence commands.
+- Replaces Large Display V2.1.0 in the Installer Beta position. The Large
+  Display remains experimental and is not a general-availability release.
+
 ### V2.1.0 Beta — November 18, 2026
 
 - Added the first paid hardware-test Beta for the 7-inch DroidLink Large
@@ -237,6 +267,23 @@ Some older releases do not have a recorded release date or detailed public notes
 - Detailed public release notes were not recorded.
 
 ## DroidLink_AP
+
+### DroidLink_AP V2.6.0 Beta — November 21, 2026
+
+- Added capability-driven Large Display setup for DL_AP random-holo behavior
+  in Maestro and PCA9685 modes.
+- Uses the same saved limits and validation as DL_AP Web Config when deploying
+  the holo draft.
+- Preserves compatibility with earlier Large Display firmware by returning the
+  extended records only when requested by a compatible Display.
+- Replaces DroidLink_AP V2.5.1 in the Installer Beta position. V2.4.0 remains
+  the Current DroidLink_AP release.
+
+### DroidLink_AP V2.5.1 Beta — November 20, 2026
+
+- Corrected Large Display Device Setup schema compatibility for the V2.5 Beta
+  line.
+- Superseded by V2.6.0 Beta.
 
 ### DroidLink_AP V2.5.0 Beta — November 18, 2026
 

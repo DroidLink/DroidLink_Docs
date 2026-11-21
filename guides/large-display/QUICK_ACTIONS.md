@@ -1,6 +1,6 @@
 # Configuring Quick Actions on the DroidLink Large Display
 
-**Document revision 1 — Reviewed November 18, 2026**
+**Document revision 2 — Reviewed November 21, 2026**
 
 ## What Quick Actions do
 
@@ -13,6 +13,11 @@ available in the current catalog.
 
 Quick Actions are stored with the active Droid Library sequence bank. This
 allows different droids or banks to have different button layouts.
+
+For MagicPanel devices, the picker contains immediate display controls and
+actual numbered effects. Configuration choices such as fonts, transitions,
+saved settings, startup behavior, and empty saved-text slots belong in the
+MagicPanel WebUI or a dedicated setup screen rather than a Dashboard action.
 
 ## Before editing
 
