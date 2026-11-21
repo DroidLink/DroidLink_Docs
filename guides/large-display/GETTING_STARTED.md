@@ -1,6 +1,6 @@
 # Getting Started with the DroidLink Large Display
 
-**Document revision 1 — Reviewed November 18, 2026**
+**Document revision 2 — Reviewed November 21, 2026**
 
 This guide covers first installation, pairing, storage, and the first catalog
 update for the 7-inch DroidLink Large Display.
@@ -17,7 +17,8 @@ You need:
 - a DroidLink license authorized for the Large Display Beta; and
 - a compatible FAT32 microSD card for saved projects, profiles, and backups.
 
-Use Master V2.3.0 Beta while testing all Large Display V2.1.0 features.
+Use Master V2.4.0 Beta and DroidLink_AP V2.6.0 Beta for the compatible
+random-holo Device Setup workflow in Large Display V2.2.0 Beta.
 
 Keep drive wheels raised and mechanisms clear while pairing and testing. The
 Large Display can control drive, dome, servos, sequences, and other physical
@@ -28,7 +29,7 @@ outputs after it connects to the Master.
 1. Open the [DroidLink Web Installer](https://droidlink.github.io/DroidLink_Installer/)
    in Google Chrome or Microsoft Edge.
 2. Connect the Large Display to the computer with a USB data cable.
-3. Select **Large Display V2.1.0 (Beta)**.
+3. Select **Large Display V2.2.0 (Beta)**.
 4. Enter the authorized DroidLink license key.
 5. Select **Erase Flash** for a first installation or deliberate factory reset.
 6. Install the firmware and wait for the Installer to report completion.
@@ -60,6 +61,16 @@ backups will not be available or will not survive a restart.
 
 Power off the Display before inserting or removing the card. Use a compatible
 FAT32-formatted microSD card and leave it installed during normal operation.
+
+For a new card, download the
+[prepared Large Display SD Card Pack](https://github.com/DroidLink/DroidLink_Display_Large/raw/refs/heads/main/DroidLink_Large_Display_SD_Pack.zip),
+then:
+
+1. Format the microSD card as FAT32.
+2. Copy everything inside the ZIP directly to the top level of the card.
+3. Confirm the card contains `DroidLink/templates/outputs` and `mp3`.
+4. Do not create a Master-MAC or Droid-name folder yourself. Pairing prepares
+   the correct folder and Main Bank automatically.
 
 ## Save the Large Display in the Master
 
@@ -103,14 +114,15 @@ with a readable audio card can supply the catalog.
 See [Devices, Update Droid, and Audio Catalogs](DEVICES_AND_UPDATES.md) for the
 complete update flow.
 
-## Save the first Droid profile
+## Name the first Droid and activate Main Bank
 
 After pairing and updating:
 
 1. Open **Droid Library**.
-2. Save the connected droid with a clear name.
+2. Tap **Name Current** and give the connected Droid a clear name.
 3. Confirm the profile shows the expected Master MAC.
-4. Leave **Main Bank** active until additional banks are intentionally created.
+4. Tap **Main Bank** once to activate and verify its 31 user sequence slots.
+5. Leave Main Bank on the Droid until another bank is intentionally activated.
 
 The profile keeps this droid's projects, banks, controls, templates, and
 backups separate from other droids used with the same Large Display.

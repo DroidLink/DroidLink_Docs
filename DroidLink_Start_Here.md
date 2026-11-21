@@ -88,19 +88,20 @@ Do not continue until the Master and Watch Display communicate successfully.
 
 ## Optional after Step 3: Install the Large Display Beta
 
-Large Display V2.1.0 is an optional hardware-test Beta for the Waveshare
+Large Display V2.2.0 is an optional hardware-test Beta for the Waveshare
 ESP32-S3-Touch-LCD-7. It is configured as an additional Display and does not
 replace the normal Watch Display setup in this installation roadmap.
 
 Use [Getting Started with the DroidLink Large Display](guides/large-display/GETTING_STARTED.md)
 to:
 
-1. Install **Large Display V2.1.0 (Beta)** through the DroidLink Installer.
-2. Prepare the optional but strongly recommended microSD card.
+1. Install **Large Display V2.2.0 (Beta)** through the DroidLink Installer.
+2. Prepare the strongly recommended microSD card using the supplied SD Card
+   Pack.
 3. Enable the Large Display and save its MAC in Master System Setup.
 4. Save the Master MAC on the Large Display.
 5. Run Update Droid and Update Audio.
-6. Save the connected droid as a named profile.
+6. Name the connected Droid and activate Main Bank once to verify it.
 
 Continue with the normal hardware and safety steps below after the Large
 Display reports **Master Online**.
