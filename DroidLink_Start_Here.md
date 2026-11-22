@@ -1,6 +1,6 @@
 # Start Here with DroidLink
 
-**Document revision 7 — Reviewed November 18, 2026**
+**Document revision 8 — Reviewed November 22, 2026**
 
 Use this page as the main roadmap for a new DroidLink installation. Complete the sections in order and follow the linked guide whenever a section directs you to it.
 
@@ -92,16 +92,26 @@ Large Display V2.2.0 is an optional hardware-test Beta for the Waveshare
 ESP32-S3-Touch-LCD-7. It is configured as an additional Display and does not
 replace the normal Watch Display setup in this installation roadmap.
 
+The complete Large Display workflow requires **Master V2.4.0 Beta**. If Step 3
+installed the Master version marked Current, back up its configuration and use
+the Installer to update it to Master V2.4.0 Beta without **Erase Flash**. Use
+DroidLink Slave V2.5.0 Beta for Large Display Slave setup and Full Droid
+Sequence tracks, and DroidLink_AP V2.6.0 Beta for the corresponding DL_AP and
+random-holo workflows.
+
 Use [Getting Started with the DroidLink Large Display](guides/large-display/GETTING_STARTED.md)
 to:
 
-1. Install **Large Display V2.2.0 (Beta)** through the DroidLink Installer.
-2. Prepare the strongly recommended microSD card using the supplied SD Card
+1. Update the Master to **Master Controller V2.4.0 (Beta)**.
+2. Install **Large Display V2.2.0 (Beta)** through the DroidLink Installer.
+3. Prepare the strongly recommended microSD card using the supplied SD Card
    Pack.
-3. Enable the Large Display and save its MAC in Master System Setup.
-4. Save the Master MAC on the Large Display.
-5. Run Update Droid and Update Audio.
-6. Name the connected Droid and activate Main Bank once to verify it.
+4. Enable the Large Display and save its MAC in Master System Setup.
+5. Save the Master MAC on the Large Display.
+6. Run Update Droid and Update Audio.
+7. Name the connected Droid and review Main Bank. Do not activate it on an
+   existing droid until its contents are ready to replace all live user Full
+   Droid Sequence slots.
 
 Continue with the normal hardware and safety steps below after the Large
 Display reports **Master Online**.

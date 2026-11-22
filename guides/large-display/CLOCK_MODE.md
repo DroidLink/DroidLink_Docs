@@ -1,6 +1,6 @@
 # Using Clock Mode on the DroidLink Large Display
 
-**Document revision 1 — Reviewed November 18, 2026**
+**Document revision 2 — Reviewed November 22, 2026**
 
 ## What Clock Mode does
 
@@ -14,7 +14,7 @@ Normal DroidLink communication continues through its configured Master.
 
 ## Configure Clock Mode
 
-1. Open **Navigation**.
+1. Open **Tools**.
 2. Tap **Clock Mode**.
 3. Turn **Clock Mode** on.
 4. Choose the **Return Delay After Touch**.

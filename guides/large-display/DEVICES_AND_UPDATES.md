@@ -1,11 +1,11 @@
 # Devices, Update Droid, and Audio Catalogs
 
-**Document revision 1 — Reviewed November 18, 2026**
+**Document revision 2 — Reviewed November 22, 2026**
 
 ## What the Devices screen does
 
 The Devices screen shows the devices saved on the Master and keeps the Large
-Display's working catalogs synchronized. Open **Navigation**, then **Devices**.
+Display's working catalogs synchronized. Open **Tools**, then **Devices**.
 
 From this screen you can:
 

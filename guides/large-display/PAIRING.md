@@ -1,6 +1,6 @@
 # Pairing the DroidLink Large Display
 
-**Document revision 1 — Reviewed November 18, 2026**
+**Document revision 2 — Reviewed November 22, 2026**
 
 ## What pairing does
 
@@ -23,13 +23,13 @@ Both sides must know the other side's address.
 
 ## Connect to the Master
 
-On the Large Display:
+When no Master is saved, the Pairing screen opens automatically. To return to
+it later, open **Tools**, then **Pairing**.
 
-1. Open **Navigation**, then **Pairing**.
-2. Verify the displayed Large Display MAC is the address saved in the Master.
-3. Enter the six bytes of the Master MAC. Colons are supplied by the screen.
-4. Tap **Save & Connect**.
-5. Wait for the Master status to change to online and for state synchronization
+1. Verify the displayed Large Display MAC is the address saved in the Master.
+2. Enter the six bytes of the Master MAC. Colons are supplied by the screen.
+3. Tap **Save & Connect**.
+4. Wait for the Master status to change to online and for state synchronization
    to finish.
 
 The entry accepts hexadecimal characters `0-9` and `A-F`.

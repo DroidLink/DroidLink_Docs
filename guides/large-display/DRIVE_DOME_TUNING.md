@@ -1,6 +1,6 @@
 # Drive and Dome Tuning on the DroidLink Large Display
 
-**Document revision 1 — Reviewed November 18, 2026**
+**Document revision 2 — Reviewed November 22, 2026**
 
 ## What the tuning screen changes
 
@@ -32,7 +32,7 @@ person is operating the Droid.
 
 ## Load the current settings
 
-1. Open **Navigation**, then **Drive + Dome Tuning**.
+1. Open **Tools**, then **Drive + Dome Tuning**.
 2. Confirm the Master is online.
 3. Tap **Load** on each card if the current values are not already shown.
 4. Check the active drive-mode name before moving a drive slider.

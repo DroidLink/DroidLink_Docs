@@ -1,6 +1,6 @@
 # DroidLink Documentation Index
 
-**Index revision 2 — Reviewed November 18, 2026**
+**Index revision 3 — Reviewed November 22, 2026**
 
 This is the complete public guide library for DroidLink. Use the **Read online** link for the latest maintained instructions or download the matching PDF for printing and offline use.
 
@@ -99,6 +99,7 @@ RadarEye installation steps are provided by the DroidLink Installer. Additional 
 ## Additional downloads and revision records
 
 - [DroidLink Audio Pack V1](downloads/DroidLink_Audio_Pack_v1.zip)
+- [Large Display SD Card Pack](downloads/DroidLink_Large_Display_SD_Pack.zip)
 - [Downloadable PDF Revision History](downloads/guides/PDF_Revision_History.md)
 
 The revision history contains the exact SHA-256 checksum for every maintained downloadable PDF.

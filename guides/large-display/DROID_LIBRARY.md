@@ -1,6 +1,6 @@
 # Using the Droid Library and Sequence Banks
 
-**Document revision 2 — Reviewed November 21, 2026**
+**Document revision 4 — Reviewed November 22, 2026**
 
 ## What the Droid Library stores
 
@@ -36,7 +36,7 @@ the **Saved Droids** list is empty.
 ## Name the current Droid
 
 1. Pair and connect the Large Display to the intended Master.
-2. Open **Navigation**, then **Droid Library**.
+2. Open **Tools**, then **Droid Library**.
 3. Tap **Name Current**.
 4. Enter a friendly name and tap Save.
 
@@ -71,8 +71,9 @@ The summary uses two separate lines:
 - **On Droid** is the bank whose 31 user slots were verified on the Droid.
 
 **On Droid: Unknown - Activate a Bank** does not mean the SD files were lost.
-It means the Display cannot prove which bank is currently installed. Activate
-the intended bank once to create a verified state.
+It means the Display cannot prove which bank is currently installed. Do not
+activate a bank merely to clear this status. Activation replaces every live
+`DSEQ01`-`DSEQ31` slot with the contents of the selected SD bank.
 
 ## Create an empty bank
 
@@ -89,6 +90,11 @@ A bank copy includes its user projects, labels, Quick Actions, and saved RC
 controls. Creating the copy does not automatically activate it.
 
 ## Activate a bank
+
+Activation is a replacement operation, not an import from the live Droid. It
+does not copy existing Master or device sequences into the selected SD bank.
+Before activating a bank on an existing droid, confirm that the bank contains
+every user Full Droid Sequence that should remain installed.
 
 1. Tap the desired bank.
 2. Review the activation warning.

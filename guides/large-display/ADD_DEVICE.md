@@ -1,6 +1,6 @@
 # Adding a Device with the DroidLink Large Display
 
-**Document revision 1 — Reviewed November 18, 2026**
+**Document revision 2 — Reviewed November 22, 2026**
 
 ## What Add Device does
 
@@ -28,7 +28,7 @@ The Master can store up to 12 configured devices. A device with a different save
 
 On the Large Display:
 
-1. Open **Navigation**.
+1. Open **Tools**.
 2. Open **Devices**.
 3. Tap **+ Add Device**.
 4. Leave the Add Device window open while it scans.

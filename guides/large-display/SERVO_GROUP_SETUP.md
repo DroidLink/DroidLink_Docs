@@ -1,6 +1,6 @@
 # Configuring Servo Groups with the DroidLink Large Display
 
-**Document revision 1 — Reviewed November 18, 2026**
+**Document revision 2 — Reviewed November 22, 2026**
 
 ## What a servo group does
 
@@ -21,7 +21,7 @@ arms that should move together.
 
 ## Create a group
 
-1. Open **Navigation**, **Devices**, then **Setup** for the device.
+1. Open **Tools**, **Devices**, then **Setup** for the device.
 2. Select **Groups**.
 3. Tap **+ Group**.
 4. Enter a unique group name.

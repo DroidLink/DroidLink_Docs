@@ -1,6 +1,6 @@
 # Configuring Physical Inputs with the DroidLink Large Display
 
-**Document revision 1 — Reviewed November 18, 2026**
+**Document revision 2 — Reviewed November 22, 2026**
 
 ## What Input Setup does
 
@@ -50,7 +50,7 @@ The value shown on the Input Setup screen takes priority if a future firmware or
 
 On the Large Display:
 
-1. Open **Navigation**.
+1. Open **Tools**.
 2. Open **Devices**.
 3. Find the device and tap **Setup**.
 4. Wait until Device Setup finishes loading and shows **Ready**.

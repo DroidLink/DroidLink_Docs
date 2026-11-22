@@ -1,6 +1,6 @@
 # Getting Started with the DroidLink Large Display
 
-**Document revision 2 — Reviewed November 21, 2026**
+**Document revision 4 — Reviewed November 22, 2026**
 
 This guide covers first installation, pairing, storage, and the first catalog
 update for the 7-inch DroidLink Large Display.
@@ -17,8 +17,21 @@ You need:
 - a DroidLink license authorized for the Large Display Beta; and
 - a compatible FAT32 microSD card for saved projects, profiles, and backups.
 
-Use Master V2.4.0 Beta and DroidLink_AP V2.6.0 Beta for the compatible
-random-holo Device Setup workflow in Large Display V2.2.0 Beta.
+## Compatible firmware
+
+The complete Large Display V2.2.0 Beta workflow is designed for these matching
+Beta releases:
+
+- **Master V2.4.0 Beta** for Large Display setup, Full Droid Sequences, Sentry,
+  bank controls, and the current device-setup relay;
+- **DroidLink Slave V2.5.0 Beta** when configuring a DroidLink Slave or using
+  its Full Droid Sequence tracks; and
+- **DroidLink_AP V2.6.0 Beta** when configuring a DL_AP device or using its Full
+  Droid Sequence and random-holo features.
+
+Earlier or Current firmware may still pair and provide the functions it
+supports, but unavailable capabilities will not become available merely by
+installing the Large Display firmware.
 
 Keep drive wheels raised and mechanisms clear while pairing and testing. The
 Large Display can control drive, dome, servos, sequences, and other physical
@@ -63,7 +76,7 @@ Power off the Display before inserting or removing the card. Use a compatible
 FAT32-formatted microSD card and leave it installed during normal operation.
 
 For a new card, download the
-[prepared Large Display SD Card Pack](https://github.com/DroidLink/DroidLink_Display_Large/raw/refs/heads/main/DroidLink_Large_Display_SD_Pack.zip),
+[prepared Large Display SD Card Pack](../../downloads/DroidLink_Large_Display_SD_Pack.zip),
 then:
 
 1. Format the microSD card as FAT32.
@@ -88,12 +101,14 @@ The Small Display and Large Display must use their own correct MAC addresses.
 
 ## Pair the Large Display
 
-1. On the Large Display, open **Navigation**, then **Pairing**.
-2. Confirm that the displayed Large Display MAC matches the address saved in
+When no Master is saved, the Pairing screen opens automatically. To return to
+it later, open **Tools**, then **Pairing**.
+
+1. Confirm that the displayed Large Display MAC matches the address saved in
    the Master.
-3. Enter the six bytes of the Master MAC. The screen supplies the colons.
-4. Tap **Save & Connect**.
-5. Wait for the Dashboard to report **Master Online**.
+2. Enter the six bytes of the Master MAC. The screen supplies the colons.
+3. Tap **Save & Connect**.
+4. Wait for the Dashboard to report **Master Online**.
 
 See [Pairing the Large Display](PAIRING.md) for saved Droid profiles, switching
 between Masters, and pairing troubleshooting.
@@ -102,7 +117,7 @@ between Masters, and pairing troubleshooting.
 
 1. Power the Master and every DroidLink device that should appear on the
    Display.
-2. Open **Navigation**, then **Devices**.
+2. Open **Tools**, then **Devices**.
 3. Tap **Update Droid**.
 4. Wait for the final result and confirm the required devices show **Updated**.
 5. Tap **Update Audio** if audio track names are needed.
@@ -114,18 +129,28 @@ with a readable audio card can supply the catalog.
 See [Devices, Update Droid, and Audio Catalogs](DEVICES_AND_UPDATES.md) for the
 complete update flow.
 
-## Name the first Droid and activate Main Bank
+## Name the first Droid and review Main Bank
 
 After pairing and updating:
 
-1. Open **Droid Library**.
+1. Open **Tools**, then **Droid Library**.
 2. Tap **Name Current** and give the connected Droid a clear name.
 3. Confirm the profile shows the expected Master MAC.
-4. Tap **Main Bank** once to activate and verify its 31 user sequence slots.
-5. Leave Main Bank on the Droid until another bank is intentionally activated.
+4. Review Main Bank and its saved sequence count.
 
 The profile keeps this droid's projects, banks, controls, templates, and
 backups separate from other droids used with the same Large Display.
+
+Do not activate Main Bank merely to clear **On Droid: Unknown**. Pairing creates
+the SD bank, but it does not prove that the bank matches user sequences already
+installed on an existing droid. Activating any bank replaces all live
+`DSEQ01`-`DSEQ31` slots and removes every user slot that is not stored in the
+selected bank. `DSEQ00` Home All is kept.
+
+Activate Main Bank during first setup only when the droid has no user Full
+Droid Sequences to preserve and Main Bank is the intended replacement. For an
+existing droid, prepare the intended SD bank and review the activation warning
+before replacing its live sequence slots.
 
 ## First safety test
 

@@ -1,6 +1,6 @@
 # Device Setup on the DroidLink Large Display
 
-**Document revision 2 — Reviewed November 21, 2026**
+**Document revision 3 — Reviewed November 22, 2026**
 
 ## What Device Setup does
 
@@ -34,7 +34,7 @@ Do not edit the same device in Web Config and Device Setup at the same time.
 
 ## Open Device Setup
 
-1. Open **Navigation**, then **Devices**.
+1. Open **Tools**, then **Devices**.
 2. Run **Update Droid** and wait for the device to show **Updated**.
 3. Find the device and tap **Setup**.
 4. Wait for the status to show the device setup is ready.

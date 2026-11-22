@@ -1,6 +1,6 @@
 # Building Full Droid Sequences on the DroidLink Large Display
 
-**Document revision 1 — Reviewed November 18, 2026**
+**Document revision 2 — Reviewed November 22, 2026**
 
 ## What a Full Droid Sequence is
 
@@ -39,7 +39,7 @@ replaced when another bank is activated.
 
 ## Open the builder
 
-Open **Navigation**, then **Full Droid Sequences**.
+Open **Tools**, then **Full Droid Sequences**.
 
 Use the `-` and `+` controls at the bottom to select the DSEQ slot. Tap the
 sequence name at the top to give the current project a useful name.

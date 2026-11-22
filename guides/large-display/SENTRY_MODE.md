@@ -1,6 +1,6 @@
 # Configuring Sentry Mode with the DroidLink Large Display
 
-**Document revision 1 — Reviewed November 18, 2026**
+**Document revision 2 — Reviewed November 22, 2026**
 
 ## What Sentry Mode does
 
@@ -33,7 +33,7 @@ Begin with sound and idle actions only. Add dome movement and sequences after th
 
 On the Large Display:
 
-1. Open **Navigation**.
+1. Open **Tools**.
 2. Tap **Sentry Setup**.
 3. Wait for the status message to report that the Sentry setup was loaded from the Master.
 
