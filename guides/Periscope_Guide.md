@@ -251,20 +251,15 @@ When using DroidLink, add `:PS` before the command.
 
 ## Sequence Commands
 
-A sequence command selects and configures the requested lighting sequence. If the Periscope LEDs are currently off, the sequence is prepared but will not be displayed until the lights are enabled with:
-
-```text
-:PSON
-```
+A sequence command selects and immediately displays the requested lighting sequence. You do not need to send a separate `:PSON` command first.
 
 For example, to select and display the Classic R2 Startup sequence:
 
 ```text
 :PSQ0
-:PSON
 ```
 
-If the LEDs are already on, sending another sequence command changes to that sequence immediately. Use `:PSOFF` or `:PSX` to turn the LEDs off.
+Sending another sequence command changes to that sequence immediately. Use `:PSOFF` or `:PSX` to turn the LEDs off. `:PSON` resumes the previously selected effect after it has been turned off.
 
 | Native Command | DroidLink Command | Description |
 |---|---|---|
